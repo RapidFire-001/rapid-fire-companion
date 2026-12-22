@@ -9,3 +9,5 @@ This repository holds project documentation. Supported hardware, installation in
 ## Support
 
 For questions, email [Rapid Fire Software Support](mailto:support@rapidfiresoftware.net). When reporting a problem, include the app version if available, what you were trying to do, and any error message you saw.
+
+© 2026 RapidFire. All rights reserved. Third-party names belong to their respective owners.
