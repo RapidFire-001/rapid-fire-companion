@@ -1,0 +1,49 @@
+Rapid Fire Companion
+Documentation licence
+
+Copyright (c) 2026 Rapid Fire. All rights reserved.
+
+Scope
+-----
+These terms cover only the original material that Rapid Fire owns in the
+project description and documentation for Rapid Fire Companion. They do not
+grant a licence to software, firmware, hardware designs or any future
+release.
+
+Personal and private use only
+-----------------------------
+You may download, read, print and keep copies of the documentation free of
+charge for your own personal, private, non-commercial use only. Keep
+copyright and licence notices intact.
+
+This licence does not permit business or commercial use, including use in a
+workshop, in training for a business or as part of a service for customers.
+This applies even if no separate fee is charged for the material. Business
+or commercial use requires separate written permission from Rapid Fire.
+
+This licence does not grant permission to sell, republish or redistribute
+Rapid Fire material. Please share the link to the official repository so
+others can obtain their own copy.
+
+Existing rights
+---------------
+These terms do not limit rights granted by applicable law, by the GitHub
+Terms of Service for public repositories or by any applicable third-party
+licence.
+
+Third-party material
+--------------------
+Third-party material retains its own copyright and licence terms. Those
+terms take precedence for that material. Nothing here restricts rights
+granted by other copyright holders or by applicable law. References to other
+products do not imply endorsement.
+
+Warranty and liability
+----------------------
+Rapid Fire provides its material as is, without express or implied warranty
+to the extent permitted by law. To that extent, Rapid Fire accepts no
+liability for loss or damage arising from use of the material. Nothing here
+excludes or limits any right, guarantee or remedy that cannot lawfully be
+excluded or limited.
+
+Contact Rapid Fire at support@rapidfiresoftware.net.
